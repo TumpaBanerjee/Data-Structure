@@ -45,7 +45,7 @@ class SingleLinkedList:
         temp=self.start
         if temp.link==None:   #check weather linked list contains single node
             item=temp.info
-            self.start==None
+            self.start=None
             del temp
             return item
         else:
