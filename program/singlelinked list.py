@@ -111,12 +111,12 @@ class SingleLinkedList:
     def delete_by_item(self,item):
         temp=self.start
         prev=temp
-        while temp!=None and temp.info!=item1: 
+        while temp!=None and temp.info!=item: 
             print(temp.info,item1)
             prev=temp
             temp=temp.link
         if temp==None:
-            prev.link=nd
+            print("Item not found")
             return
         else:
             prev.link=temp.link
